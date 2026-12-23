@@ -11,9 +11,7 @@
 <p align="center"<img src="https://y2k.neocities.org/blinkiez/37415evfhgpai7u.gif" alt="blinkie">
 
 
-<p align="center"><img src="https://file.garden/aA1qN-TwXWPVZ6HZ/TFstamp.gif" alt="blinkie">
-
- <p align="center"><img src="https://file.garden/aXu9FpkcPAJchg9c/Pixels/Red/IMG_4430.gif" width="90" alt="Animated Pixels" />
+<p align="center"><img src="https://file.garden/aA1qN-TwXWP
  
   
          
